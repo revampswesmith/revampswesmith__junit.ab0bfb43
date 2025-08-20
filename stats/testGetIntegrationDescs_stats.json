@@ -1,0 +1,4090 @@
+JBMC version 6.5.0 (cbmc-6.5.0) 64-bit x86_64 linux
+Trying to load Java main class: Main
+Found Java main class: Main
+Java: added 2336 String or Class constant symbols
+Generating GOTO Program
+Running GOTO functions transformation passes
+Running with 16 object bits, 48 offset bits (default)
+Starting Bounded Model Checking
+Unwinding recursion java::Main.<clinit_wrapper> iteration 1
+Unwinding loop java::Main.nondetBlockJUnit4ClassRunnerOrig:(I)LBlockJUnit4ClassRunnerOrig;.0 iteration 1 file Main.java line 178 function java::Main.nondetBlockJUnit4ClassRunnerOrig:(I)LBlockJUnit4ClassRunnerOrig; bytecode-index 20 thread 0
+Unwinding recursion java::java.lang.Integer.<clinit_wrapper> iteration 1
+Unwinding recursion java::Set.<clinit_wrapper> iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.0 iteration 1 file Main.java line 83 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 59 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.0 iteration 2 file Main.java line 83 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 59 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Not unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.0 iteration 3 file Main.java line 83 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 59 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.1 iteration 1 file Main.java line 89 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 86 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.1 iteration 2 file Main.java line 89 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 86 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Not unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.1 iteration 3 file Main.java line 89 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 86 thread 0
+Unwinding loop java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.0 iteration 1 file BlockJUnit4ClassRunnerOrig.java line 73 function java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet; bytecode-index 21 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.0 iteration 2 file BlockJUnit4ClassRunnerOrig.java line 73 function java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet; bytecode-index 21 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Not unwinding loop java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.0 iteration 3 file BlockJUnit4ClassRunnerOrig.java line 73 function java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet; bytecode-index 21 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.0 iteration 1 file Main.java line 83 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 59 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.0 iteration 2 file Main.java line 83 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 59 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Not unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.0 iteration 3 file Main.java line 83 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 59 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.1 iteration 1 file Main.java line 89 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 86 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.1 iteration 2 file Main.java line 89 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 86 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Not unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.1 iteration 3 file Main.java line 89 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 86 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.0 iteration 1 file Main.java line 83 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 59 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.0 iteration 2 file Main.java line 83 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 59 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Not unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.0 iteration 3 file Main.java line 83 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 59 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.1 iteration 1 file Main.java line 89 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 86 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.1 iteration 2 file Main.java line 89 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 86 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Not unwinding loop java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.1 iteration 3 file Main.java line 89 function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z bytecode-index 86 thread 0
+aborting path on assume(false) at file Main.java line 50 function java::Main.testGetIntegrationDescs:()V bytecode-index 28 thread 0
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 3
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 3
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 3
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 3
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 3
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 3
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 2
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 3
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 3
+Unwinding recursion Utils.obj_equals(java.lang.Object, java.lang.Object) iteration 1
+aborting path on assume(false) at file Main.java line 51 function java::Main.testGetIntegrationDescs:()V bytecode-index 38 thread 0
+Runtime Symex: 8.30565s
+size of program expression: 40834 steps
+simple slicing removed 6 assignments
+Generated 4864 VCC(s), 3649 remaining after simplification
+Runtime Postprocess Equation: 0.00616636s
+Passing problem to string refinement loop with MiniSAT 2.2.1 without simplifier
+converting SSA
+Runtime Convert SSA: 5.14109s
+Running string refinement loop with MiniSAT 2.2.1 without simplifier
+Runtime Post-process: 4.423e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.168e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.828e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.07e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.338e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.368e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.81e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.48e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.52e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.81e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.57e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.53e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.799e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.72e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.473e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.963e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.556e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.706e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.629e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.666e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.701e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.692e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.533e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.719e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.167e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.858e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.687e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.767e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.575e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.002e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.475e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.025e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.046e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.483e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.257e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.843e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.886e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.382e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.441e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.938e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.373e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.999e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.49e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.699e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.894e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.974e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.893e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.771e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.96e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.82e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.8e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.464e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.61e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.005e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.86e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.226e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.01e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.59e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.24e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.17e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.045e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.3e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.01e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.25e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.14e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.553e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.72e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.282e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.61e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.42e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.13e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.28e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.91e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.161e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.121e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.577e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.399e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.893e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.635e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.934e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.341e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.7e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.548e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.602e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.048e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.789e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.912e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.896e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.832e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.552e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.11e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.142e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.752e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.426e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.734e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.69e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.653e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.744e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.201e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.45e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.727e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.53e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.216e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.28e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.707e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.58e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.872e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.977e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.26e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.446e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.332e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.325e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.107e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.94e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.918e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.658e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.061e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.511e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.74e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.328e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.756e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.416e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.374e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.766e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.688e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.861e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.285e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.173e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.826e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.472e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.928e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.437e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.855e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.793e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.863e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.558e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.22e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.07e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.538e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.763e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.696e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.52e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.423e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.859e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.805e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.442e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.36e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.04e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.619e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.656e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.69e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.903e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.622e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.807e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.335e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.91e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.859e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.759e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.038e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.928e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.478e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.124e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.497e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.771e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.711e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.183e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.793e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.641e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.356e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.078e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.686e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.919e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.346e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.674e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.481e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.007e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.482e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.153e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.544e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.026e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.758e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.859e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.872e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.704e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.756e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.675e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.719e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.934e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.673e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.921e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.801e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.575e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.87e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.122e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.552e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.139e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.584e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.815e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.169e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.821e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.62e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.883e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.422e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.462e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.219e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.142e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.563e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.013e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.274e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.828e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.594e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.633e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.209e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.03e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.06e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.113e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.61e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.103e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.446e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.328e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.67e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.33e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.664e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.738e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.841e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.461e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.699e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.249e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.67e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.592e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.532e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.018e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.538e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.077e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.655e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.097e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.756e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.557e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.788e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.67e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.029e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.83e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.806e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.414e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.507e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.228e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.519e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.498e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.046e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.577e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.841e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.831e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.359e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.034e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.507e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.732e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.742e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.437e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.298e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.05e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.549e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.017e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.047e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.37e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.659e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.436e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.29e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.734e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.7e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.868e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.144e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.893e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.599e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.548e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.22e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.95e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.26e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.31e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.724e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.509e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.58e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.131e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.615e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.489e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.462e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.431e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.155e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.86e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.412e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.485e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.367e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.603e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.549e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.153e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.426e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.867e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.317e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.541e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.683e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.977e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.639e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.506e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.687e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.513e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.609e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.765e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.313e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.316e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.663e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.47e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.238e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.226e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.559e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.73e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.366e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.03e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.468e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.818e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.625e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.699e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.74e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.562e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.276e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.935e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.813e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.725e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.091e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.832e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.851e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.322e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.66e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.479e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.573e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.646e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.957e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.6e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.062e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.73e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.77e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.131e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.75e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.159e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.516e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.774e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.825e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.692e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.237e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.9e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.432e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.387e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.794e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.027e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.75e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.498e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.542e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.645e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.646e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.729e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.901e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.542e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.127e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.75e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.765e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.356e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.368e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.188e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.534e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.845e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.253e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.329e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.168e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.643e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.15e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.345e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.543e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.076e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.554e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.052e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.67e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.367e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.487e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.701e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.396e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.08e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.351e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.06e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.5e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.802e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.517e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.746e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.8e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.669e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.221e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.069e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.913e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.91e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.151e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.239e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.783e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.645e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.767e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.17e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.576e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.232e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.11e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.053e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.766e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.958e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.298e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.363e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.564e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.571e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.404e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.991e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.618e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.792e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.14e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.71e-07s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.654e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.521e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.21e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.713e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.408e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.119e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.121e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.028e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.654e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.786e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.146e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.645e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.601e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.098e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.76e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.325e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.197e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.35e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.305e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.31e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.159e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.257e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.933e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.713e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.379e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.036e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.827e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.692e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.298e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.239e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.394e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.885e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.354e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.335e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.928e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.208e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.759e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.112e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.579e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.176e-06s
+135 variables, 392 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+1613803 variables, 8319384 clauses
+SAT checker: instance is SATISFIABLE
+BV-Refinement: got SAT, and it simulates => SAT
+Total iterations: 1
+Runtime Post-process: 3.591e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.026e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.338e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.742e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.21e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.674e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.174e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.538e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.83e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.047e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.259e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.246e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.172e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.098e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.096e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.238e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.879e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.458e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.811e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.328e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.038e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.093e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.75e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.93e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.188e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.283e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.77e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.741e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.0662e-05s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.329e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.915e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.283e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.983e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.593e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.15e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.625e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.177e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.362e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.665e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.568e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.323e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.45e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.364e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.747e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.129e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.205e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.497e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.923e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.538e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.74e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.622e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.225e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.519e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.528e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.179e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.485e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.801e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.41e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.83e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.343e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.953e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.307e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.593e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.332e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.26e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.151e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.558e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.302e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.562e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.929e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.923e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.443e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.548e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.525e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.3e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.791e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.007e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.989e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.979e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.071e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.689e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.445e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.718e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.506e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.793e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.397e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.146e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.598e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.39e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.77e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.092e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.67e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.03e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.922e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.897e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.537e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.921e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.885e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.557e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.545e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.475e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.62e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.311e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.648e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.647e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.62e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.755e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.508e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.087e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.873e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.583e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.317e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.95e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.575e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.794e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.34e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.973e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.574e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.372e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.472e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.808e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.92e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.269e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.758e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.252e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.289e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.346e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.727e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.206e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.447e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.639e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.375e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.339e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.5e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.028e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.21e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.664e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.415e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.84e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.002e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.177e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.875e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.264e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.568e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.14e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.847e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.07e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.73e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.96e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.82e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.917e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.605e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.906e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.758e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.564e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.075e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.306e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.046e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.168e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.83e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.69e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.15e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.11e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.11e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.206e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 9.56e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.81e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.226e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.618e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.54e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.395e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 8.76e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.18e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.46e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.404e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.16e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.15e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.88e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.135e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.71e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.59e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.84e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.149e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.034e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.9e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.05e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.125e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.41e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.455e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.561e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.96e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.525e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.451e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.06e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.6e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.755e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.625e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.332e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.201e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.9e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.717e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.403e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.81e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.021e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.644e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.79e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.108e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.16e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.3e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.21e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.24e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.03e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.96e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.15e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.74e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.248e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.37e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.085e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.32e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.5e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.152e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.27e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.246e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.093e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.528e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.147e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.118e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.759e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.837e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.372e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.277e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.467e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.321e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.34e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.046e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.905e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.46e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.422e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.625e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.575e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.11e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.572e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.17e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.607e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 9.41e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.967e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.103e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.232e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.38e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.389e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.44e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.66e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.445e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.045e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.238e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.411e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.911e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.113e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.85e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.292e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.004e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.976e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.417e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.96e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.773e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.17e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.588e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.881e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.836e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.41e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.489e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.896e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.582e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.15e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.873e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.744e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.73e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 9.02e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.541e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.454e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.43e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.105e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.398e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.176e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.232e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.876e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.295e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.289e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.161e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.934e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.39e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.98e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.221e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.098e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.042e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.568e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.47e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.514e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.417e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.21e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.464e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.281e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.651e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.516e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.305e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.076e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.402e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.646e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.64e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.135e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.529e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.228e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.171e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.617e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.281e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.346e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.685e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.589e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.636e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.993e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.373e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.711e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.598e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.07e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.301e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.705e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.534e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.039e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.92e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.02e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.813e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.237e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.446e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.357e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.019e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.9e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.382e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.654e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.617e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.009e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.786e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.404e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.266e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.087e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.84e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.131e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.821e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.81e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.2e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.599e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.003e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.28e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.236e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.54e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.429e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.264e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.088e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.571e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.942e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.12e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.28e-07s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.627e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.349e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.002e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.446e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.691e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.495e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.54e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.763e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.144e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.09e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.443e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.308e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.651e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.47e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.853e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.704e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.627e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.351e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.299e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.13e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.561e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.416e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.37e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.484e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.445e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.312e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.016e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.256e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.616e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.457e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.084e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.825e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.451e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.429e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.6e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.287e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.199e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.748e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.9e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.636e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.41e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.702e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.663e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.551e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.486e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.023e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.19e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.52e-07s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 8.1e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.15e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.007e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.769e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.76e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.332e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.648e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.57e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.155e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.289e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.295e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.397e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.209e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.505e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.959e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.776e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.783e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.307e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.833e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.477e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.514e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.112e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.57e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.607e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.296e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.97e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.46e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.216e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.562e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.572e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.744e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.086e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.936e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.358e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.033e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.471e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.416e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.057e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.449e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.279e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.79e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.449e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.36e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.256e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.431e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.785e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.497e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.324e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.428e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.563e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.436e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.606e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.403e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.372e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.716e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.837e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.614e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.559e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.35e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.773e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.28e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.57e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.912e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.749e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.1e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.15e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.169e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.798e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.497e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.061e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.567e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.512e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.916e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.88e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.207e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.512e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.899e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.404e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.987e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.574e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.199e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.782e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.881e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.287e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.096e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.32e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.528e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.292e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.68e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.827e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.782e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.84e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.886e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 8.72e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.57e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.255e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.267e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.03e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.38e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.89e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.99e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.472e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.725e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.036e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.367e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.824e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.04e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.017e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.246e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.86e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.503e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.566e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.051e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.491e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.218e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.75e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.457e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.443e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.624e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.771e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.988e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.723e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.386e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.149e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.141e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.199e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.858e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.96e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.582e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.497e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.277e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.534e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.696e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.308e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.748e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.326e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.164e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.537e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.89e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.565e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.906e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.654e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.474e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.332e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.945e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.78e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.661e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.408e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.98e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.562e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.1e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.622e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.173e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.174e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.58e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.158e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.595e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.026e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.252e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.198e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.514e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.311e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.28e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.75e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.136e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.425e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.91e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.412e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.186e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.74e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.295e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.13e-07s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.078e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.643e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.253e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.62e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.963e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.566e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.18e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.809e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.21e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.31e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.753e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.557e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.002e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.121e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.391e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.06e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.628e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.527e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.083e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.68e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.54e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.281e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.44e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.451e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.44e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.492e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.369e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.8e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.138e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.402e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.01e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.66e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.305e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.055e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.183e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.483e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.145e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.469e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.366e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.226e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.567e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.244e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.203e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.641e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.514e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.271e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.483e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.311e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 5.5e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.039e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.745e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 9.27e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.229e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.223e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.088e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.478e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.565e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.44e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.218e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.399e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.309e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.451e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.022e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.195e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.962e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.305e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 6.69e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.853e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.032e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.652e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.377e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.112e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.405e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.39e-06s
+1 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.432e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.33e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.343e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.967e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.98e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.268e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.133e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.385e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.709e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.887e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.813e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.214e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.525e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 7.03e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.256e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.86e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.713e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.415e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 2.273e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.166e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.011e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 2.259e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 8.4e-07s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.377e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.762e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.477e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.592e-06s
+66 variables, 34 clauses
+SAT checker: instance is SATISFIABLE
+Runtime Post-process: 1.288e-06s
+33 variables, 0 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.149e-06s
+65 variables, 2 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+Runtime Post-process: 1.359e-06s
+67 variables, 34 clauses
+SAT checker inconsistent: instance is UNSATISFIABLE
+1619986 variables, 4125397 clauses
+SAT checker: instance is UNSATISFIABLE
+BV-Refinement: got UNSAT, and the proof passes => UNSAT
+Total iterations: 1
+Runtime Solver: 40.0077s
+Runtime decision procedure: 45.1589s
+
+** Results:
+[array-create-negative-size.1] Array size should be >= 0: SUCCESS
+[array-create-negative-size.2] Array size should be >= 0: SUCCESS
+[array-create-negative-size.3] Array size should be >= 0: SUCCESS
+[array-create-negative-size.4] Array size should be >= 0: SUCCESS
+[array-create-negative-size.5] Array size should be >= 0: SUCCESS
+[array-create-negative-size.6] Array size should be >= 0: SUCCESS
+[array-create-negative-size.7] Array size should be >= 0: SUCCESS
+[array-create-negative-size.8] Array size should be >= 0: SUCCESS
+[array-create-negative-size.9] Array size should be >= 0: SUCCESS
+function java::java.lang.String.length:()I
+[java::java.lang.String.length:()I.1] assertion: SUCCESS
+
+function java::java.lang.String.startsWith:(Ljava/lang/String;)Z
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.1] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.2] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.3] assertion: SUCCESS
+[java::java.lang.String.startsWith:(Ljava/lang/String;)Z.4] assertion: SUCCESS
+
+BlockJUnit4ClassRunnerNew.java function java::BlockJUnit4ClassRunnerNew.<init>:(LMap;LSet;)V
+[java::BlockJUnit4ClassRunnerNew.<init>:(LMap;LSet;)V.null-pointer-exception.1] line 35 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerNew.<init>:(LMap;LSet;)V.null-pointer-exception.2] line 36 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerNew.<init>:(LMap;LSet;)V.null-pointer-exception.3] line 37 Null pointer check: SUCCESS
+
+BlockJUnit4ClassRunnerNew.java function java::BlockJUnit4ClassRunnerNew.getIntegrationDescs:()LSet;
+[java::BlockJUnit4ClassRunnerNew.getIntegrationDescs:()LSet;.null-pointer-exception.1] line 70 Null pointer check: SUCCESS
+
+BlockJUnit4ClassRunnerOrig.java function java::BlockJUnit4ClassRunnerOrig.<init>:()V
+[java::BlockJUnit4ClassRunnerOrig.<init>:()V.null-pointer-exception.1] line 25 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.<init>:()V.null-pointer-exception.2] line 26 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.<init>:()V.null-pointer-exception.3] line 26 Null pointer check: SUCCESS
+
+BlockJUnit4ClassRunnerOrig.java function java::BlockJUnit4ClassRunnerOrig.describeChild:(LFrameworkMethod;Z)LDescription;
+[java::BlockJUnit4ClassRunnerOrig.describeChild:(LFrameworkMethod;Z)LDescription;.null-pointer-exception.1] line 34 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.describeChild:(LFrameworkMethod;Z)LDescription;.null-pointer-exception.2] line 37 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.describeChild:(LFrameworkMethod;Z)LDescription;.null-pointer-exception.3] line 37 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.describeChild:(LFrameworkMethod;Z)LDescription;.null-pointer-exception.4] line 38 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.describeChild:(LFrameworkMethod;Z)LDescription;.null-pointer-exception.5] line 38 Null pointer check: SUCCESS
+
+BlockJUnit4ClassRunnerOrig.java function java::BlockJUnit4ClassRunnerOrig.getDesc:(LFrameworkMethod;)LDescription;
+[java::BlockJUnit4ClassRunnerOrig.getDesc:(LFrameworkMethod;)LDescription;.bad-dynamic-cast.1] line 53 Dynamic cast check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getDesc:(LFrameworkMethod;)LDescription;.null-pointer-exception.1] line 53 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getDesc:(LFrameworkMethod;)LDescription;.null-pointer-exception.2] line 53 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getDesc:(LFrameworkMethod;)LDescription;.null-pointer-exception.3] line 53 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getDesc:(LFrameworkMethod;)LDescription;.null-pointer-exception.4] line 53 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getDesc:(LFrameworkMethod;)LDescription;.null-pointer-exception.5] line 54 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getDesc:(LFrameworkMethod;)LDescription;.null-pointer-exception.6] line 54 Null pointer check: SUCCESS
+
+BlockJUnit4ClassRunnerOrig.java function java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;
+[java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.null-pointer-exception.1] line 69 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.bad-dynamic-cast.1] line 70 Dynamic cast check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.null-pointer-exception.2] line 70 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.null-pointer-exception.3] line 70 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.null-pointer-exception.4] line 70 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.null-pointer-exception.5] line 70 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.null-pointer-exception.6] line 71 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.null-pointer-exception.7] line 72 Null pointer check: SUCCESS
+[java::BlockJUnit4ClassRunnerOrig.getIntegrationDescs:()LSet;.unwind.0] line 73 unwinding assertion loop 0: SUCCESS
+
+Description.java function java::Description.<init>:(Ljava/lang/String;LList;ZLFrameworkMethod;)V
+[java::Description.<init>:(Ljava/lang/String;LList;ZLFrameworkMethod;)V.null-pointer-exception.1] line 12 Null pointer check: SUCCESS
+[java::Description.<init>:(Ljava/lang/String;LList;ZLFrameworkMethod;)V.null-pointer-exception.2] line 13 Null pointer check: SUCCESS
+[java::Description.<init>:(Ljava/lang/String;LList;ZLFrameworkMethod;)V.null-pointer-exception.3] line 14 Null pointer check: SUCCESS
+[java::Description.<init>:(Ljava/lang/String;LList;ZLFrameworkMethod;)V.null-pointer-exception.4] line 15 Null pointer check: SUCCESS
+[java::Description.<init>:(Ljava/lang/String;LList;ZLFrameworkMethod;)V.null-pointer-exception.5] line 16 Null pointer check: SUCCESS
+
+Description.java function java::Description.createTestDescription:(Ljava/lang/String;LList;ZLFrameworkMethod;)LDescription;
+[java::Description.createTestDescription:(Ljava/lang/String;LList;ZLFrameworkMethod;)LDescription;.null-pointer-exception.1] line 29 Null pointer check: SUCCESS
+
+Description.java function java::Description.equals:(Ljava/lang/Object;)Z
+[java::Description.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 23 Dynamic cast check: SUCCESS
+[java::Description.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 24 Null pointer check: SUCCESS
+[java::Description.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 24 Null pointer check: SUCCESS
+[java::Description.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 24 Null pointer check: SUCCESS
+[java::Description.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 24 Null pointer check: SUCCESS
+[java::Description.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 24 Null pointer check: SUCCESS
+[java::Description.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 24 Null pointer check: SUCCESS
+[java::Description.equals:(Ljava/lang/Object;)Z.null-pointer-exception.7] line 24 Null pointer check: SUCCESS
+[java::Description.equals:(Ljava/lang/Object;)Z.null-pointer-exception.8] line 24 Null pointer check: SUCCESS
+
+FrameworkMethod.java function java::FrameworkMethod.<init>:(Ljava/lang/String;Ljava/lang/String;)V
+[java::FrameworkMethod.<init>:(Ljava/lang/String;Ljava/lang/String;)V.null-pointer-exception.1] line 6 Null pointer check: SUCCESS
+[java::FrameworkMethod.<init>:(Ljava/lang/String;Ljava/lang/String;)V.null-pointer-exception.2] line 7 Null pointer check: SUCCESS
+[java::FrameworkMethod.<init>:(Ljava/lang/String;Ljava/lang/String;)V.null-pointer-exception.3] line 8 Null pointer check: SUCCESS
+[java::FrameworkMethod.<init>:(Ljava/lang/String;Ljava/lang/String;)V.null-pointer-exception.4] line 9 Null pointer check: SUCCESS
+
+FrameworkMethod.java function java::FrameworkMethod.equals:(Ljava/lang/Object;)Z
+[java::FrameworkMethod.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 29 Dynamic cast check: SUCCESS
+[java::FrameworkMethod.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 30 Null pointer check: SUCCESS
+[java::FrameworkMethod.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 30 Null pointer check: SUCCESS
+[java::FrameworkMethod.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 30 Null pointer check: SUCCESS
+[java::FrameworkMethod.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 30 Null pointer check: SUCCESS
+[java::FrameworkMethod.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 30 Null pointer check: SUCCESS
+[java::FrameworkMethod.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 30 Null pointer check: SUCCESS
+
+FrameworkMethod.java function java::FrameworkMethod.getAnnotations:()LList;
+[java::FrameworkMethod.getAnnotations:()LList;.null-pointer-exception.1] line 17 Null pointer check: SUCCESS
+[java::FrameworkMethod.getAnnotations:()LList;.null-pointer-exception.2] line 18 Null pointer check: SUCCESS
+[java::FrameworkMethod.getAnnotations:()LList;.bad-dynamic-cast.1] line 19 Dynamic cast check: SUCCESS
+[java::FrameworkMethod.getAnnotations:()LList;.null-pointer-exception.3] line 19 Null pointer check: SUCCESS
+[java::FrameworkMethod.getAnnotations:()LList;.null-pointer-exception.4] line 19 Null pointer check: SUCCESS
+[java::FrameworkMethod.getAnnotations:()LList;.null-pointer-exception.5] line 19 Null pointer check: SUCCESS
+[java::FrameworkMethod.getAnnotations:()LList;.null-pointer-exception.6] line 19 Null pointer check: SUCCESS
+[java::FrameworkMethod.getAnnotations:()LList;.null-pointer-exception.7] line 20 Null pointer check: SUCCESS
+[java::FrameworkMethod.getAnnotations:()LList;.null-pointer-exception.8] line 20 Null pointer check: SUCCESS
+[java::FrameworkMethod.getAnnotations:()LList;.null-pointer-exception.9] line 20 Null pointer check: SUCCESS
+
+FrameworkMethod.java function java::FrameworkMethod.getTestName:()Ljava/lang/String;
+[java::FrameworkMethod.getTestName:()Ljava/lang/String;.null-pointer-exception.1] line 34 Null pointer check: SUCCESS
+
+List.java function java::List$1.<init>:(LList;)V
+[java::List$1.<init>:(LList;)V.null-pointer-exception.1] line 122 Null pointer check: SUCCESS
+[java::List$1.<init>:(LList;)V.null-pointer-exception.2] line 122 Null pointer check: SUCCESS
+[java::List$1.<init>:(LList;)V.null-pointer-exception.3] line 124 Null pointer check: SUCCESS
+[java::List$1.<init>:(LList;)V.null-pointer-exception.4] line 124 Null pointer check: SUCCESS
+
+List.java function java::List$1.hasNext:()Z
+[java::List$1.hasNext:()Z.null-pointer-exception.1] line 128 Null pointer check: SUCCESS
+
+List.java function java::List$1.next:()Ljava/lang/Object;
+[java::List$1.next:()Ljava/lang/Object;.null-pointer-exception.1] line 133 Null pointer check: SUCCESS
+[java::List$1.next:()Ljava/lang/Object;.null-pointer-exception.2] line 134 Null pointer check: SUCCESS
+[java::List$1.next:()Ljava/lang/Object;.null-pointer-exception.3] line 134 Null pointer check: SUCCESS
+[java::List$1.next:()Ljava/lang/Object;.null-pointer-exception.4] line 135 Null pointer check: SUCCESS
+[java::List$1.next:()Ljava/lang/Object;.null-pointer-exception.5] line 135 Null pointer check: SUCCESS
+[java::List$1.next:()Ljava/lang/Object;.null-pointer-exception.6] line 136 Null pointer check: SUCCESS
+[java::List$1.next:()Ljava/lang/Object;.null-pointer-exception.7] line 136 Null pointer check: SUCCESS
+[java::List$1.next:()Ljava/lang/Object;.null-pointer-exception.8] line 137 Null pointer check: SUCCESS
+
+List.java function java::List.<init>:()V
+[java::List.<init>:()V.null-pointer-exception.1] line 7 Null pointer check: SUCCESS
+[java::List.<init>:()V.null-pointer-exception.2] line 8 Null pointer check: SUCCESS
+[java::List.<init>:()V.null-pointer-exception.3] line 9 Null pointer check: SUCCESS
+
+List.java function java::List.access$000:(LList;)Ljava/lang/Object;
+[java::List.access$000:(LList;)Ljava/lang/Object;.null-pointer-exception.1] line 3 Null pointer check: SUCCESS
+
+List.java function java::List.access$100:(LList;)Ljava/lang/Object;
+[java::List.access$100:(LList;)Ljava/lang/Object;.null-pointer-exception.1] line 3 Null pointer check: SUCCESS
+
+List.java function java::List.add:(Ljava/lang/Object;)V
+[java::List.add:(Ljava/lang/Object;)V.null-pointer-exception.1] line 26 Null pointer check: SUCCESS
+[java::List.add:(Ljava/lang/Object;)V.null-pointer-exception.2] line 27 Null pointer check: SUCCESS
+[java::List.add:(Ljava/lang/Object;)V.null-pointer-exception.3] line 30 Null pointer check: SUCCESS
+[java::List.add:(Ljava/lang/Object;)V.null-pointer-exception.4] line 30 Null pointer check: SUCCESS
+[java::List.add:(Ljava/lang/Object;)V.null-pointer-exception.5] line 31 Null pointer check: SUCCESS
+
+List.java function java::List.contains:(Ljava/lang/Object;)Z
+[java::List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 51 Null pointer check: SUCCESS
+[java::List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 52 Null pointer check: SUCCESS
+[java::List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 55 Null pointer check: SUCCESS
+[java::List.contains:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 56 Null pointer check: SUCCESS
+
+List.java function java::List.equals:(Ljava/lang/Object;)Z
+[java::List.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 45 Dynamic cast check: SUCCESS
+[java::List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 46 Null pointer check: SUCCESS
+[java::List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 46 Null pointer check: SUCCESS
+[java::List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 46 Null pointer check: SUCCESS
+[java::List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 46 Null pointer check: SUCCESS
+[java::List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 46 Null pointer check: SUCCESS
+[java::List.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 46 Null pointer check: SUCCESS
+
+List.java function java::List.iterator:()Ljava/util/Iterator;
+[java::List.iterator:()Ljava/util/Iterator;.null-pointer-exception.1] line 122 Null pointer check: SUCCESS
+
+List.java function java::List.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+[java::List.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z.null-pointer-exception.1] line 38 Null pointer check: SUCCESS
+
+List.java function java::List.size:()I
+[java::List.size:()I.null-pointer-exception.1] line 18 Null pointer check: SUCCESS
+[java::List.size:()I.null-pointer-exception.2] line 20 Null pointer check: SUCCESS
+
+Main.java function java::Main.<clinit>:()V
+[java::Main.<clinit>:()V.null-pointer-exception.1] line 3 Null pointer check: SUCCESS
+
+Main.java function java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.1] line 72 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.2] line 72 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.3] line 72 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.4] line 74 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.5] line 74 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.6] line 74 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.7] line 74 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.bad-dynamic-cast.1] line 76 Dynamic cast check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.8] line 76 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.9] line 76 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.10] line 76 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.11] line 76 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.bad-dynamic-cast.2] line 77 Dynamic cast check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.12] line 77 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.13] line 77 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.14] line 78 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.15] line 78 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.16] line 78 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.17] line 80 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.18] line 81 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.19] line 81 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.unwind.0] line 83 unwinding assertion loop 0: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.bad-dynamic-cast.3] line 84 Dynamic cast check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.20] line 84 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.21] line 84 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.22] line 84 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.23] line 84 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.24] line 85 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.25] line 87 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.26] line 87 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.null-pointer-exception.27] line 87 Null pointer check: SUCCESS
+[java::Main.check:(LBlockJUnit4ClassRunnerOrig;LBlockJUnit4ClassRunnerNew;)Z.unwind.1] line 89 unwinding assertion loop 1: SUCCESS
+
+Main.java function java::Main.nondetBlockJUnit4ClassRunnerNew:(I)LBlockJUnit4ClassRunnerNew;
+[java::Main.nondetBlockJUnit4ClassRunnerNew:(I)LBlockJUnit4ClassRunnerNew;.null-pointer-exception.1] line 158 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetBlockJUnit4ClassRunnerOrig:(I)LBlockJUnit4ClassRunnerOrig;
+[java::Main.nondetBlockJUnit4ClassRunnerOrig:(I)LBlockJUnit4ClassRunnerOrig;.null-pointer-exception.1] line 172 Null pointer check: SUCCESS
+[java::Main.nondetBlockJUnit4ClassRunnerOrig:(I)LBlockJUnit4ClassRunnerOrig;.null-pointer-exception.2] line 176 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetDescription:(I)LDescription;
+[java::Main.nondetDescription:(I)LDescription;.null-pointer-exception.1] line 167 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetFrameworkMethod:(I)LFrameworkMethod;
+[java::Main.nondetFrameworkMethod:(I)LFrameworkMethod;.null-pointer-exception.1] line 94 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetMap_FrameworkMethod_Description:(I)LMap;
+[java::Main.nondetMap_FrameworkMethod_Description:(I)LMap;.null-pointer-exception.1] line 133 Null pointer check: SUCCESS
+[java::Main.nondetMap_FrameworkMethod_Description:(I)LMap;.null-pointer-exception.2] line 139 Null pointer check: SUCCESS
+[java::Main.nondetMap_FrameworkMethod_Description:(I)LMap;.null-pointer-exception.3] line 144 Null pointer check: SUCCESS
+
+Main.java function java::Main.nondetSet_Description:(I)LSet;
+[java::Main.nondetSet_Description:(I)LSet;.null-pointer-exception.1] line 113 Null pointer check: SUCCESS
+[java::Main.nondetSet_Description:(I)LSet;.null-pointer-exception.2] line 116 Null pointer check: SUCCESS
+[java::Main.nondetSet_Description:(I)LSet;.null-pointer-exception.3] line 121 Null pointer check: SUCCESS
+
+Main.java function java::Main.testGetIntegrationDescs:()V
+[java::Main.testGetIntegrationDescs:()V.1] line 44 no uncaught exception: SUCCESS
+[java::Main.testGetIntegrationDescs:()V.null-pointer-exception.1] line 47 Null pointer check: SUCCESS
+[java::Main.testGetIntegrationDescs:()V.null-pointer-exception.2] line 49 Null pointer check: SUCCESS
+[java::Main.testGetIntegrationDescs:()V.assertion.1] line 50 assertion at file Main.java line 50 function java::Main.testGetIntegrationDescs:()V bytecode-index 28: SUCCESS
+[java::Main.testGetIntegrationDescs:()V.null-pointer-exception.3] line 50 Null pointer check: SUCCESS
+[java::Main.testGetIntegrationDescs:()V.assertion.2] line 51 assertion at file Main.java line 51 function java::Main.testGetIntegrationDescs:()V bytecode-index 38: SUCCESS
+[java::Main.testGetIntegrationDescs:()V.null-pointer-exception.4] line 51 Null pointer check: SUCCESS
+
+Map.java function java::Map$1.<init>:(LMap;)V
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.1] line 99 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.2] line 99 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.3] line 101 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.4] line 101 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.5] line 101 Null pointer check: SUCCESS
+[java::Map$1.<init>:(LMap;)V.null-pointer-exception.6] line 101 Null pointer check: SUCCESS
+
+Map.java function java::Map$1.hasNext:()Z
+[java::Map$1.hasNext:()Z.null-pointer-exception.1] line 105 Null pointer check: SUCCESS
+
+Map.java function java::Map$1.next:()Ljava/lang/Object;
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.1] line 110 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.2] line 111 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.3] line 111 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.4] line 112 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.5] line 112 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.6] line 113 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.7] line 113 Null pointer check: SUCCESS
+[java::Map$1.next:()Ljava/lang/Object;.null-pointer-exception.8] line 114 Null pointer check: SUCCESS
+
+Map.java function java::Map.<init>:()V
+[java::Map.<init>:()V.null-pointer-exception.1] line 13 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.2] line 14 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.3] line 15 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.4] line 16 Null pointer check: SUCCESS
+[java::Map.<init>:()V.null-pointer-exception.5] line 17 Null pointer check: SUCCESS
+
+Map.java function java::Map.access$000:(LMap;)Ljava/lang/Object;
+[java::Map.access$000:(LMap;)Ljava/lang/Object;.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+
+Map.java function java::Map.access$100:(LMap;)Ljava/lang/Object;
+[java::Map.access$100:(LMap;)Ljava/lang/Object;.null-pointer-exception.1] line 4 Null pointer check: SUCCESS
+
+Map.java function java::Map.containsKey:(Ljava/lang/Object;)Z
+[java::Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 88 Null pointer check: SUCCESS
+[java::Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 88 Null pointer check: SUCCESS
+[java::Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 88 Null pointer check: SUCCESS
+[java::Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 91 Null pointer check: SUCCESS
+[java::Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 94 Null pointer check: SUCCESS
+[java::Map.containsKey:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 94 Null pointer check: SUCCESS
+
+Map.java function java::Map.equals:(Ljava/lang/Object;)Z
+[java::Map.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 31 Dynamic cast check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 32 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 32 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 33 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.4] line 33 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.5] line 34 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.6] line 34 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.7] line 35 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.8] line 35 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.9] line 38 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.10] line 38 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.11] line 39 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.12] line 39 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.13] line 40 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.14] line 40 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.15] line 41 Null pointer check: SUCCESS
+[java::Map.equals:(Ljava/lang/Object;)Z.null-pointer-exception.16] line 41 Null pointer check: SUCCESS
+
+Map.java function java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 130 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 130 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 131 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 133 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 135 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 135 Null pointer check: SUCCESS
+[java::Map.get:(Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 136 Null pointer check: SUCCESS
+
+Map.java function java::Map.iterator:()Ljava/util/Iterator;
+[java::Map.iterator:()Ljava/util/Iterator;.null-pointer-exception.1] line 99 Null pointer check: SUCCESS
+
+Map.java function java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.1] line 59 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.2] line 60 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.3] line 61 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.4] line 64 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.5] line 64 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.6] line 65 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.7] line 66 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.8] line 67 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.9] line 70 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.10] line 71 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.11] line 72 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.12] line 75 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.13] line 75 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.14] line 76 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.15] line 77 Null pointer check: SUCCESS
+[java::Map.put:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;.null-pointer-exception.16] line 78 Null pointer check: SUCCESS
+
+Map.java function java::Map.size:()I
+[java::Map.size:()I.null-pointer-exception.1] line 143 Null pointer check: SUCCESS
+[java::Map.size:()I.null-pointer-exception.2] line 145 Null pointer check: SUCCESS
+
+Set.java function java::Set.<clinit>:()V
+[java::Set.<clinit>:()V.null-pointer-exception.1] line 10 Null pointer check: SUCCESS
+
+Set.java function java::Set.<init>:()V
+[java::Set.<init>:()V.null-pointer-exception.1] line 16 Null pointer check: SUCCESS
+[java::Set.<init>:()V.null-pointer-exception.2] line 17 Null pointer check: SUCCESS
+[java::Set.<init>:()V.null-pointer-exception.3] line 17 Null pointer check: SUCCESS
+
+Set.java function java::Set.add:(Ljava/lang/Object;)V
+[java::Set.add:(Ljava/lang/Object;)V.null-pointer-exception.1] line 61 Null pointer check: SUCCESS
+[java::Set.add:(Ljava/lang/Object;)V.null-pointer-exception.2] line 61 Null pointer check: SUCCESS
+
+Set.java function java::Set.contains:(Ljava/lang/Object;)Z
+[java::Set.contains:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 45 Null pointer check: SUCCESS
+[java::Set.contains:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 45 Null pointer check: SUCCESS
+
+Set.java function java::Set.equals:(Ljava/lang/Object;)Z
+[java::Set.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 83 Dynamic cast check: SUCCESS
+[java::Set.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 84 Null pointer check: SUCCESS
+[java::Set.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 84 Null pointer check: SUCCESS
+[java::Set.equals:(Ljava/lang/Object;)Z.null-pointer-exception.3] line 84 Null pointer check: SUCCESS
+
+Set.java function java::Set.iterator:()Ljava/util/Iterator;
+[java::Set.iterator:()Ljava/util/Iterator;.null-pointer-exception.1] line 23 Null pointer check: SUCCESS
+[java::Set.iterator:()Ljava/util/Iterator;.null-pointer-exception.2] line 23 Null pointer check: SUCCESS
+
+Utils.java function java::Utils.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z
+[java::Utils.obj_equals:(Ljava/lang/Object;Ljava/lang/Object;)Z.null-pointer-exception.1] line 6 Null pointer check: SUCCESS
+
+java/lang/AssertionError.java function java::java.lang.AssertionError.<init>:()V
+[java::java.lang.AssertionError.<init>:()V.null-pointer-exception.1] line 49 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.<init>:()V
+[java::java.lang.Class.<init>:()V.null-pointer-exception.1] line 44 Null pointer check: SUCCESS
+[java::java.lang.Class.<init>:()V.null-pointer-exception.2] line 387 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.1] line 473 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.2] line 474 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.3] line 475 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.4] line 476 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.5] line 477 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.6] line 478 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.7] line 479 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverInitializeClassLiteral:(Ljava/lang/String;ZZZZZZZ)V.null-pointer-exception.8] line 480 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.cproverNondetInitialize:()V
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.1] line 454 Null pointer check: SUCCESS
+[java::java.lang.Class.cproverNondetInitialize:()V.null-pointer-exception.2] line 455 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.desiredAssertionStatus:()Z
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.1] line 421 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.2] line 428 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.3] line 429 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.4] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.5] line 430 Null pointer check: SUCCESS
+[java::java.lang.Class.desiredAssertionStatus:()Z.null-pointer-exception.6] line 432 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;
+[java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;.null-pointer-exception.1] line 114 Null pointer check: SUCCESS
+[java::java.lang.Class.forName:(Ljava/lang/String;)Ljava/lang/Class;.null-pointer-exception.2] line 115 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;
+[java::java.lang.Class.getClassLoader:()Ljava/lang/ClassLoader;.null-pointer-exception.1] line 191 Null pointer check: SUCCESS
+
+java/lang/Class.java function java::java.lang.Class.getName:()Ljava/lang/String;
+[java::java.lang.Class.getName:()Ljava/lang/String;.null-pointer-exception.1] line 158 Null pointer check: SUCCESS
+
+java/lang/Error.java function java::java.lang.Error.<init>:()V
+[java::java.lang.Error.<init>:()V.null-pointer-exception.1] line 58 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.<init>:(I)V
+[java::java.lang.Integer.<init>:(I)V.null-pointer-exception.1] line 625 Null pointer check: SUCCESS
+[java::java.lang.Integer.<init>:(I)V.null-pointer-exception.2] line 626 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.equals:(Ljava/lang/Object;)Z
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 750 Dynamic cast check: SUCCESS
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.null-pointer-exception.1] line 750 Null pointer check: SUCCESS
+[java::java.lang.Integer.equals:(Ljava/lang/Object;)Z.null-pointer-exception.2] line 750 Null pointer check: SUCCESS
+
+java/lang/Integer.java function java::java.lang.Integer.intValue:()I
+[java::java.lang.Integer.intValue:()I.null-pointer-exception.1] line 669 Null pointer check: SUCCESS
+
+java/lang/Number.java function java::java.lang.Number.<init>:()V
+[java::java.lang.Number.<init>:()V.null-pointer-exception.1] line 55 Null pointer check: SUCCESS
+
+java/lang/Object.java function java::java.lang.Object.<init>:()V
+[java::java.lang.Object.<init>:()V.null-pointer-exception.1] line 40 Null pointer check: SUCCESS
+
+java/lang/String.java function java::java.lang.String.equals:(Ljava/lang/Object;)Z
+[java::java.lang.String.equals:(Ljava/lang/Object;)Z.bad-dynamic-cast.1] line 1573 Dynamic cast check: SUCCESS
+
+java/lang/Throwable.java function java::java.lang.Throwable.<init>:()V
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.2] line 201 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.1] line 264 Null pointer check: SUCCESS
+[java::java.lang.Throwable.<init>:()V.null-pointer-exception.3] line 266 Null pointer check: SUCCESS
+
+org/cprover/CProverString.java function java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.1] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.2] line 159 Null pointer check: SUCCESS
+[java::org.cprover.CProverString.equals:(Ljava/lang/String;Ljava/lang/String;)Z.null-pointer-exception.3] line 159 Null pointer check: SUCCESS
+
+** 0 of 293 failed (1 iterations)
+VERIFICATION SUCCESSFUL

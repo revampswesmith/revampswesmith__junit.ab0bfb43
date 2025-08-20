@@ -1,0 +1,14 @@
+{
+    "benchmark": "junit",
+    "passed_tests": [
+        "testConstructor",
+        "testDescribeChild",
+        "testGetDescriptions",
+        "testGetIntegrationDescs",
+        "testGetDescription"
+    ],
+    "total_tests": 5,
+    "jar_path": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/junit/build/libs/junit-1.0.jar",
+    "output_dir": "/nas/long_context_reasoning/revamp/src/reasoning/gt_benchmarks/junit/stats",
+    "failed": []
+}
